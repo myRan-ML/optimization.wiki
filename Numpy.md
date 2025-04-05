@@ -115,4 +115,4 @@ u_new = 2*u - u_old + c**2 * dt**2 * laplacian(u)
 - [官方文档](numpy.org/doc)
 - 《Python数据科学手册》（Jake VanderPlas著）
 - [NumPy教程项目](github.com/numpy/numpy-tutorials)
-- [交互式学习](learnxinyminutes.com/docs/numpy)
+- [交互式学习](https://learn.datacamp.com/courses/intro-to-python-for-data-science)
